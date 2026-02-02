@@ -1,0 +1,32 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@RenderSection("Title", required: false)</title>
+
+    <link rel="stylesheet" href="~/css/site.css" />
+
+    @RenderSection("Styles", required: false)
+</head>
+<body>
+<header>
+    <nav>
+        <a asp-page="/Index">Home</a> |
+        <a asp-page="/FirmA">Firm A</a> |
+        <a asp-page="/FirmB">Firm B</a>
+    </nav>
+</header>
+
+<main>
+    <h2>
+        @RenderSection("CompanyName", required: false)
+    </h2>
+
+    <p>
+        @RenderSection("CompanyDescription", required: false)
+    </p>
+
+    @RenderBody()
+</main>
+</body>
+</html>
